@@ -1,0 +1,10 @@
+schema_version = 2
+
+[soc]
+name = "sm8475"
+description = "Qualcomm SM8475 (Snapdragon 8+ Gen 1 / Cape): Cortex-A510/A710/X2, GICv3, 19.2 MHz timer"
+source_repository = "https://github.com/yzddmr6/linux-sm8450-liuqin"
+source_revision = "ed0dad5d20d01abae222372e5c9981069311f22f"
+
+[components]
+include = ["ArmCpu", "ArmDTPlatform"]
