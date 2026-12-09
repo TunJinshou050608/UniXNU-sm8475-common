@@ -1,2 +1,2 @@
-# Shared SM8475 patch paths for xnu-12377, one per line in application order.
-# Populated incrementally during Phase 2+ bring-up.
+# SoC patch paths for xnu-12377, one per line in application order.
+native-smp-secondary.patch
