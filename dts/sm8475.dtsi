@@ -37,6 +37,11 @@
             reg = <0 0x17100000 0 0x10000>, <0 0x17180000 0 0x200000>;
             redistributor-stride = /bits/ 64 <0x40000>;
         };
+        ufsphy: phy@1d80000 {
+            compatible = "qcom,sm8475-qmp-ufs-phy", "qcom,ufs-phy-qmp-v4-cape";
+            reg = <0 0x1d80000 0 0x2000>;
+            status = "disabled";
+        };
         ufs: ufs@1d84000 {
             compatible = "qcom,sm8475-ufshc", "qcom,sm8450-ufshc";
             unixnu,adt-name = "ufshc";
